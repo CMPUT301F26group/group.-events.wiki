@@ -1,4 +1,3 @@
-Entrant (Drake):
 * SearchBar
 * List of campsites
 * Campsite details
