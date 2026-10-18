@@ -11,7 +11,9 @@ Nazar:
 * AvailabilitySchedule
 ---
 
-## Campsite Owner
+Drake
+
+### Campsite Owner
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -30,17 +32,18 @@ Nazar:
 | Update campsite details ||
 | Set number of lottery winners ||
 
-## Notification
+### Notification
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 
-## Lottery/Waitlist
+
+### Lottery/Waitlist
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 
-## QR Code
+### QR Code
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
