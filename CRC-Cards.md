@@ -1,5 +1,5 @@
 Mohib:
-* Entrant
+
 ### Entrant
 
 | Responsibilities | Collaborators |
@@ -20,7 +20,7 @@ Mohib:
 |receive notification||
 |rate campsite||
 
-* CampsiteOwner
+
 ### CampsiteOwner
 
 | Responsibilities | Collaborators |
@@ -36,7 +36,7 @@ Mohib:
 |send message||
 
 
-* Administrator
+
 ### Administrator
 
 | Responsibilities | Collaborators |
@@ -47,7 +47,7 @@ Mohib:
 |review notification logs|notifications|
 |review messages|messages|
 
-* Campsite
+
 ### Campsite
 
 | Responsibilities | Collaborators |
