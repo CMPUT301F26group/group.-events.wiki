@@ -10,6 +10,7 @@ Nazar:
 * Lottery
 * AvailabilitySchedule
 ---
+Drake:
 * Owner
 * Notification
 * Waitlist
