@@ -8,8 +8,7 @@ Nazar:
 * Reservation
 * Lottery
 * AvailabilitySchedule
-
-
+---
 * Owner
 * Notification
 * Waitlist
