@@ -21,8 +21,47 @@ Mohib:
 |rate campsite||
 
 * CampsiteOwner
+### CampsiteOwner
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|register campsite|campsite|
+|manage campsite details|lottert|
+|view campsite details|reservation|
+|view campsite list|entrant|
+|list/update campsite in lottery|notification|
+|view booked campsite dates|message|
+|view all reservations||
+|view/send notifications||
+|send message||
+
+
 * Administrator
+### Administrator
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|remove registered campsites/profiles/images|campsite|
+|browse campsites/profiles/images|profile|
+|remove campsite owner|images|
+|review notification logs|notifications|
+|review messages|messages|
+
 * Campsite
+### Campsite
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|store location||
+|store dates||
+|store maximum occupancy||
+|store rating||
+|store image||
+|||
+|||
+|||
+|||
+
 ---
 Nazar:
 * Location
