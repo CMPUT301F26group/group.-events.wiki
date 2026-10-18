@@ -52,15 +52,15 @@ Mohib:
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|store location||
-|store dates||
-|store maximum occupancy||
-|store rating||
-|store image||
-|||
-|||
-|||
-|||
+|store location|location|
+|store dates|dates|
+|store maximum occupancy|rating|
+|store rating|image|
+|store image|lottery|
+|have a lottery|QR code|
+|have a QR code|reservation|
+|store reservation status|campsite owner|
+|Have an owner||
 
 ---
 Nazar:
