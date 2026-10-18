@@ -1,7 +1,7 @@
-* Entrant
-* CampsiteOwner
-* Administrator
-* Campsite
+* Entrant (Mohib)
+* CampsiteOwner (Mohib)
+* Administrator (Mohib)
+* Campsite (Mohib)
 * Location
 * Reservation
 * Lottery
