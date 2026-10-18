@@ -9,7 +9,9 @@
 * Owner
 * Notification
 * Waitlist
-* QRCode  
+* QRCode
+* * This one
+
 ---  
 From user stories:  
 * UserProfile
