@@ -10,27 +10,40 @@ Nazar:
 * Lottery
 * AvailabilitySchedule
 ---
-Drake:
-* Owner
+
+## Campsite Owner
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Register Campsite | Campsite |
+| Register campsite | Campsite |
 | Create waitlist / lottery | Lottery/waitlist |
 | Set campsite availability | Availability |
-| Provide Location of campsite | Location |
+| Provide location of campsite | Location |
 | Set registration period | Entrant |
-| Set Booking period | Reservation |
+| Set booking period | Reservation |
 | Set waitlist capacity | Notification |
-| Update Lottery Listing | Rules/Policies |
-| Reject Reservation |Message|
+| Update lottery listing | Rules/Policies |
+| Reject reservation |Message|
 | Send notifications ||
-| Confirm reserver has read rules and policy ||
-| Message Reserving User ||
+| Confirm entrant has read rules and policy ||
+| Message reserving entrant ||
+| Update campsite details ||
+| Set number of lottery winners ||
 
-* Notification
-* Waitlist
-* QRCode
+## Notification
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+
+## Lottery/Waitlist
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+
+## QR Code
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 ---  
 From user stories:  
