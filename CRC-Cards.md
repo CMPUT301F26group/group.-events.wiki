@@ -49,6 +49,10 @@ Drake
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Add entrant | Entrant |
+| Choose winners | Campsite Owner (entity that creates lottery) |
+| update attributes (window, campsite, etc) | Campsite (What the lottery is for) |
+|| Availability (The time window that the lottery is for) |
 
 ### QR Code
 
