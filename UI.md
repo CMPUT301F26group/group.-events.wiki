@@ -18,7 +18,7 @@ Owner: (Mohib)
 * Manage lottery
 * Campsite reservation history
 
-Admin:
+Admin (Nazar):
 * Dashboard
 * User search
 * Manage user/view user details
@@ -31,3 +31,7 @@ Drake:
 - Entrant campsite viewer page (Calendar, ratings, policy, availability, entry lottery buttons)
 - Entrant creation page
 - Entrant profile page (past and future reservations, reservations, user settings and info)
+
+Illia:
+
+Abhinav:
