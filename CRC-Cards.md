@@ -1,5 +1,25 @@
 Mohib:
 * Entrant
+### Entrant
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|search for campsite|campsite|
+|filter campsite|lottery|
+|view campsite|waiting list|
+|join lottery|reservation|
+|join lottery waiting list|profile|
+|leave lottery waiting list|rating|
+|receive lottery winning/losing notification||
+|accept/decline lottery win||
+|view reservation||
+|view past reservations||
+|cancel reservation||
+|update personal information||
+|delete profile||
+|receive notification||
+|rate campsite||
+
 * CampsiteOwner
 * Administrator
 * Campsite
