@@ -10,7 +10,6 @@
 * Notification
 * Waitlist
 * QRCode
-  * This one
 
 ---  
 From user stories:  
