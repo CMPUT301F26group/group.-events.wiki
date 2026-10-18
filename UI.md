@@ -17,7 +17,18 @@
 * Settings page
 * QR Code scanner screen
 * Rating component
+* Calendar
 
 Owner:
 * My campsites (Manage, see when booked, etc.)
 * Register campsite
+* Manage lottery
+* Campsite reservation history
+
+Admin:
+* Dashboard
+* User search
+* Manage user/view user details
+* Notification logs
+* Admin image viewer/search
+* Message log
