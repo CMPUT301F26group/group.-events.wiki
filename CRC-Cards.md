@@ -36,7 +36,14 @@ Drake
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-
+| Notify entrant | Entrant|
+| Opt out | Campsite Owner|
+|| Admin |
+|| User profile (How entrant opt out of notifications) |
+|| Confirmation (Notify entrant their reservation is confirmed) |
+|| Reservation (Notify entrant if their reservation was accepted or declined) |
+|| Lottery (Notify entrant they won lottery) |
+|| Message (Notify entrant when they receive a message) |
 
 ### Lottery/Waitlist
 
