@@ -12,6 +12,7 @@ Nazar:
 ---
 Drake:
 * Owner
+
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Register Campsite | Campsite |
