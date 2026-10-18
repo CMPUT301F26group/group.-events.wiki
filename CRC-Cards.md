@@ -54,6 +54,9 @@ Drake
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Generate QR code | Entrant (can scan) |
+|| Campsite Owner (can create) |
+|| Campsite (what the code links to) |
 
 ---  
 From user stories:  
