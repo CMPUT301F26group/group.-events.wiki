@@ -1,7 +1,3 @@
-* SearchBar
-* List of campsites
-* Campsite details
-* *  Reviews, etc.
 * Onboarding:
 * *  Input name, email, accept terms and conditions, etc.
 * Campsite Creation/Update
@@ -34,4 +30,7 @@ Admin:
 * Message log
 
 Drake:
-- sdadasdasd
+- Entrant campsite search and filter page
+- Entrant campsite viewer page (Calendar, ratings, policy, availability, entry lottery buttons)
+- Entrant creation page
+- Entrant profile page (past and future reservations, reservations, user settings and info)
