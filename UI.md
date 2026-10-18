@@ -12,11 +12,15 @@
 * Rating component
 * Calendar
 
+---
+
 Owner: (Mohib)
 * My campsites (Manage, see when booked, etc.)
 * Register campsite
 * Manage lottery
 * Campsite reservation history
+
+---
 
 Admin (Nazar):
 * Dashboard
@@ -26,12 +30,10 @@ Admin (Nazar):
 * Admin image viewer/search
 * Message log
 
+---
+
 Drake:
 - Entrant campsite search and filter page
 - Entrant campsite viewer page (Calendar, ratings, policy, availability, entry lottery buttons)
 - Entrant creation page
 - Entrant profile page (past and future reservations, reservations, user settings and info)
-
-Illia:
-
-Abhinav:
