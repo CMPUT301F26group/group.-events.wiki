@@ -4,9 +4,6 @@
 * Notifications
 * MessagingList/History
 * * Each message
-* User Profile page
-* *  Edit
-* *  Delete
 * Reservation History (And confirmation)
 * *  My waitlists (Join/leave waitlist too)
 * *  Lottery result component
