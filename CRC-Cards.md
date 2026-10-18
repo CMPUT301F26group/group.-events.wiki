@@ -2,10 +2,14 @@
 * CampsiteOwner (Mohib)
 * Administrator (Mohib)
 * Campsite (Mohib)
+
+Nazar:
 * Location
 * Reservation
 * Lottery
 * AvailabilitySchedule
+
+
 * Owner
 * Notification
 * Waitlist
