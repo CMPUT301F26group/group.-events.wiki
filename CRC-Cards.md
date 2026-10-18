@@ -10,7 +10,8 @@
 * Notification
 * Waitlist
 * QRCode  
---- From user stories:
+---  
+From user stories:  
 * UserProfile
 * Confirmation
 * Rating/Review
