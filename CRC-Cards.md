@@ -1,7 +1,8 @@
-* Entrant (Mohib)
-* CampsiteOwner (Mohib)
-* Administrator (Mohib)
-* Campsite (Mohib)
+Mohib:
+* Entrant
+* CampsiteOwner
+* Administrator
+* Campsite
 ---
 Nazar:
 * Location
