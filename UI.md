@@ -19,7 +19,7 @@
 * Rating component
 * Calendar
 
-Owner:
+Owner: (Mohib)
 * My campsites (Manage, see when booked, etc.)
 * Register campsite
 * Manage lottery
