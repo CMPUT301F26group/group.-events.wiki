@@ -37,7 +37,7 @@ Drake
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Notify entrant | Entrant|
-| Opt out | Campsite Owner|
+| Opt-out of notifications | Campsite Owner|
 || Admin |
 || User profile (How entrant opt out of notifications) |
 || Confirmation (Notify entrant their reservation is confirmed) |
