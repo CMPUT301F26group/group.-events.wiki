@@ -34,22 +34,14 @@ Admin (Nazar):
 
 Drake:
 - Entrant creation page
-<img width="359" height="800" alt="image" src="https://github.com/user-attachments/assets/b48ac6bf-6d1f-4032-a77d-c017343516b1" />
-
 - Entrant profile page (past and future reservations, reservations, user settings and info)
-<img width="359" height="797" alt="image" src="https://github.com/user-attachments/assets/93f63cdc-3926-4370-b21b-2bffb535a4a5" />
-
 - Entrant viewing past, and future campsites they stay at containing status of lottery and the date along with a couple of filters
-<img width="357" height="798" alt="image" src="https://github.com/user-attachments/assets/36de1010-a8f6-4850-b21c-c5757f7cfd92" />
-
-
 - Entrant campsite search and filter page
-<img width="360" height="796" alt="image" src="https://github.com/user-attachments/assets/d2cb541c-4901-4fcb-9856-52a56cd50aca" />
-
 - Entrants results after searching for campsites
-<img width="358" height="795" alt="image" src="https://github.com/user-attachments/assets/f80e442f-fc1e-4fd2-8fbb-34aaae27f1b8" />
-
 - Entrant viewing single campsite from results (Calendar, ratings, policy, availability, entry lottery buttons)
-<img width="360" height="801" alt="image" src="https://github.com/user-attachments/assets/8f4ecb7b-e9c4-4da4-a102-316a2efa7db5" />
+
+<img width="1428" height="1635" alt="CMPUT_301_storyboard_sequences" src="https://github.com/user-attachments/assets/606f962f-d5e3-4740-b1db-a93c29d4bea1" />
+
+
 
 
