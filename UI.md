@@ -20,6 +20,9 @@ Owner: (Mohib)
 * Manage lottery
 * Campsite reservation history
 
+<img width="1170" height="1410" alt="Image 2026-10-19 at 4 13 PM" src="https://github.com/user-attachments/assets/fee3330c-043b-48c0-a5a4-1a6dbf41de72" />
+
+
 ---
 
 Admin (Nazar):
