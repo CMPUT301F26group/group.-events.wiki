@@ -64,10 +64,45 @@ Mohib:
 
 ---
 Nazar:
-* Location
-* Reservation
-* Lottery
-* AvailabilitySchedule
+
+### Location
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store campsite coordinates | Campsite |
+
+### Reservation
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Create and confirm campsite reservations | Campsite |
+| Check availability of requested dates | Entrant |
+| Track reservation details (entrant, campsite, dates, status) | AvailabilitySchedule |
+| Cancel or reject reservations | Owner |
+| Update campsite availability when reservations are created or cancelled | Notification |
+| Provide reservation details for confirmation and notifications | Confirmation | 
+
+### Lottery
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Manage lottery registration and booking periods | CampsiteOwner | 
+| Manage entrants joining and leaving the waiting list | Entrant | 
+| Randomly select the winners | Notification |
+| Track lottery status and results | AvailabilitySchedule |
+| Handle acceptance or decline of lottery offers | Reservation |
+| Provide eligible campsites and available dates to winners ||
+| Trigger winner and loser notifications | |
+
+### AvailabilitySchedule
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store available dates for a campsite| Campsite | 
+| Allow campsite owners to set and update available dates | CampsiteOwner |
+| Check whether requested dates are available | Reservation |
+| Mark dates as booked when a reservation is confirmed | Entrant |
+| Restore availability when a reservation is cancelled or rejected | Lottery |
+| Provide available dates to lottery winners ||
+| Provide availability information for calendar display ||
 ---
 
 Drake
