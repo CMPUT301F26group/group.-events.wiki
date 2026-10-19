@@ -39,7 +39,7 @@ Drake:
 - Entrant profile page (past and future reservations, reservations, user settings and info)
 <img width="359" height="797" alt="image" src="https://github.com/user-attachments/assets/93f63cdc-3926-4370-b21b-2bffb535a4a5" />
 
-- Entrant viewing past, and future campsites they stay at containing status
+- Entrant viewing past, and future campsites they stay at containing status of lottery and the date along with a couple of filters
 <img width="357" height="798" alt="image" src="https://github.com/user-attachments/assets/36de1010-a8f6-4850-b21c-c5757f7cfd92" />
 
 
