@@ -1,13 +1,8 @@
 * Onboarding:
-* * Accept terms and conditions
-
+- Accept terms and conditions
 - Page for entrant reserving a campsite for a specific timeline from the reservation history page.
-
-* Reservation History (And confirmation) - for enterant
-* *  My waitlists (Join/leave waitlist too)
-* *  Lottery result component
-
-* Edit campsite - for owner
+- Lottery result component
+- Edit campsite - for owner
 
 ---
 
