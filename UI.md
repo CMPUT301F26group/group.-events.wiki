@@ -53,7 +53,7 @@ Drake:
 - Entrant viewing single campsite from results (Calendar, ratings, policy, availability, entry lottery buttons)
 
 <img width="1428" alt="CMPUT_301_storyboard_sequences" src="https://github.com/user-attachments/assets/606f962f-d5e3-4740-b1db-a93c29d4bea1" />
-<img width="1920" height="1000" alt="CMPUT_301_storyboard_sequences-Drake-app-flow" src="https://github.com/user-attachments/assets/1c6b4ead-3633-4a1f-bdb2-5572caf94077" />
+<img width="1920" alt="CMPUT_301_storyboard_sequences-Drake-app-flow" src="https://github.com/user-attachments/assets/1c6b4ead-3633-4a1f-bdb2-5572caf94077" />
 
 ---
 
@@ -65,7 +65,7 @@ Abhinav:
 - Settings page (editing personal information, opting out of notifications, viewing app policies and guidelines, and deleting a profile).
 - QR code scanner page (scanning a campsite's promotional QR code, viewing campsite details, and joining or leaving the lottery waitlist).
 
-<img width="1428" height="1000" alt="CMPUT 301 - Abhinav UI " src="https://github.com/user-attachments/assets/c26d4e0a-3f8f-476f-91dd-6b9a4d64dcc2" />
+<img width="1428" alt="CMPUT 301 - Abhinav UI " src="https://github.com/user-attachments/assets/c26d4e0a-3f8f-476f-91dd-6b9a4d64dcc2" />
 
-<img width="1920" height="1000" alt="CMPUT301 - Abhinav Story Board Use Case Flows" src="https://github.com/user-attachments/assets/27f9686e-8640-4cf4-8746-f41b4270dcb7" />
+<img width="1920" alt="CMPUT301 - Abhinav Story Board Use Case Flows" src="https://github.com/user-attachments/assets/27f9686e-8640-4cf4-8746-f41b4270dcb7" />
 
