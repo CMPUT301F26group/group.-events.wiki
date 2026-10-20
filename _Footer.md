@@ -1,0 +1,11 @@
+**Abhinav:**
+
+- Rating campsite page (selecting a rating from 1–5 stars, submitting the rating, and viewing confirmation).
+- Messaging list/history page (viewing messages from campsite owners, opening individual messages, and composing/sending messages).
+- Notifications page (lottery winning and losing notifications, reservation confirmations, cancellation notifications, and notification history).
+- Settings page (editing personal information, opting out of notifications, viewing app policies and guidelines, and deleting a profile).
+- QR code scanner page (scanning a campsite's promotional QR code, viewing campsite details, and joining or leaving the lottery waitlist).
+
+<img width="2840" height="3580" alt="CMPUT 301 - Abhinav UI " src="https://github.com/user-attachments/assets/88bb75de-85fd-47d4-8182-fe8e8b678f30" />
+
+<img width="2736" height="3755" alt="CMPUT301 - Abhinav Story Board Use Case Flows" src="https://github.com/user-attachments/assets/019a8435-3207-4f7f-b62b-2e945e9af053" />
