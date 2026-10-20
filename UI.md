@@ -56,7 +56,7 @@ Drake:
 - Entrant viewing single campsite from results (Calendar, ratings, policy, availability, entry lottery buttons)
 
 <img width="1428" alt="CMPUT_301_storyboard_sequences" src="https://github.com/user-attachments/assets/606f962f-d5e3-4740-b1db-a93c29d4bea1" />
-<img width="1920" height="1100" alt="CMPUT_301_storyboard_sequences-Drake-app-flow" src="https://github.com/user-attachments/assets/1c6b4ead-3633-4a1f-bdb2-5572caf94077" />
+<img width="1920" height="1000" alt="CMPUT_301_storyboard_sequences-Drake-app-flow" src="https://github.com/user-attachments/assets/1c6b4ead-3633-4a1f-bdb2-5572caf94077" />
 
 
 
