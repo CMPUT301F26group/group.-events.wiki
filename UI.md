@@ -6,7 +6,7 @@
 * Entrant Reservation Confirmation Page
 <img width="716" height="682" alt="Entrant Reservation Confirmation Page and Edit page" src="https://github.com/user-attachments/assets/dd05e52d-8260-49ff-8935-93851779767f" />
 
-<img width="511" height="311" alt="Lottery result component" src="https://github.com/user-attachments/assets/8a966e7e-839f-475b-beb2-0862091dfe8c" />
+<img width="503" height="312" alt="Lottery result component" src="https://github.com/user-attachments/assets/bbc9b51d-b4a6-4473-91cf-25602e3815ab" />
 
 - The reservation confirmation page can be viewed either from the Lottery result component or from the history view of campsites.
 ---
