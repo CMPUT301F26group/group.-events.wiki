@@ -1,6 +1,4 @@
-* Onboarding:
-- Accept terms and conditions
-
+* Accept terms and conditions
 * Lottery result component
 * Edit campsite - for owner
 * Entrant Reservation Confirmation Page
