@@ -1,10 +1,12 @@
 * Onboarding:
-* *  Input name, email, accept terms and conditions, etc.
-* Campsite Creation/Update
-* Reservation History (And confirmation)
+* * Accept terms and conditions
+
+* Reservation History (And confirmation) - for enterant
 * *  My waitlists (Join/leave waitlist too)
 * *  Lottery result component
-* Calendar
+
+* Edit campsite - for owner
+* Calendar with reservation - for entrant 
 
 ---
 
