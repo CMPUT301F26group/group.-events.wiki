@@ -8,6 +8,7 @@
 
 <img width="511" height="311" alt="Lottery result component" src="https://github.com/user-attachments/assets/8a966e7e-839f-475b-beb2-0862091dfe8c" />
 
+The reservation confirmation page can be viewed either from the Lottery result component or from the history view of campsites.
 ---
 
 Owner: (Mohib)
