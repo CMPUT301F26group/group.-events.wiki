@@ -192,9 +192,6 @@ Abhinav:
 
 ---  
 From user stories:  
-* UserProfile
 * Confirmation
-* Rating/Review
 * Image
 * Rules/Policies
-* Message
