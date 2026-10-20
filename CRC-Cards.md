@@ -156,6 +156,40 @@ Drake
 || Campsite Owner (can create) |
 || Campsite (what the code links to) |
 
+---
+
+
+Abhinav:
+
+### Rating/Review
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store rating given by an entrant | Entrant |
+| Associate rating with a campsite | Campsite |
+| Provide rating information for campsite display | |
+
+### Message
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store message content | CampsiteOwner |
+| Store sender and recipient information | Entrant |
+| Record message date and time | Reservation |
+| Associate message with a reservation | Administrator |
+| Provide message information for viewing and logs | Notification |
+
+### UserProfile
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store user's personal information | Entrant |
+| Maintain updated profile information | Image |
+| Store profile image reference | Notification |
+| Store notification preferences | Administrator |
+| Provide profile information for display and management | |
+| Support identification of profiles for deletion | |
+
 ---  
 From user stories:  
 * UserProfile
