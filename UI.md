@@ -1,6 +1,8 @@
 * Onboarding:
 * * Accept terms and conditions
 
+- Page for entrant reserving a campsite for a specific timeline from the reservation history page.
+
 * Reservation History (And confirmation) - for enterant
 * *  My waitlists (Join/leave waitlist too)
 * *  Lottery result component
@@ -69,4 +71,6 @@ Abhinav:
 <img width="1428" alt="CMPUT 301 - Abhinav UI " src="https://github.com/user-attachments/assets/c26d4e0a-3f8f-476f-91dd-6b9a4d64dcc2" />
 
 <img width="1920" alt="CMPUT301 - Abhinav Story Board Use Case Flows" src="https://github.com/user-attachments/assets/27f9686e-8640-4cf4-8746-f41b4270dcb7" />
+
+---
 
