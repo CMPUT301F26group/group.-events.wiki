@@ -6,7 +6,6 @@
 * *  Lottery result component
 
 * Edit campsite - for owner
-* Calendar with reservation - for entrant 
 
 ---
 
