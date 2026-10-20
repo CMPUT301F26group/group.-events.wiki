@@ -1,10 +1,12 @@
 * Onboarding:
 - Accept terms and conditions
-- Lottery result component
 
+* Lottery result component
 * Edit campsite - for owner
 * Entrant Reservation Confirmation Page
-<img width="716" height="682" alt="Screenshot 2026-10-20 at 16 05 06" src="https://github.com/user-attachments/assets/d287f5ae-ad98-4b8d-b6a3-2b8d5a663e6b" />
+<img width="716" height="682" alt="Entrant Reservation Confirmation Page and Edit page" src="https://github.com/user-attachments/assets/dd05e52d-8260-49ff-8935-93851779767f" />
+
+<img width="511" height="311" alt="Lottery result component" src="https://github.com/user-attachments/assets/8a966e7e-839f-475b-beb2-0862091dfe8c" />
 
 ---
 
