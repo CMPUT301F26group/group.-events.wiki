@@ -46,5 +46,13 @@ Drake:
 <img width="1428" height="1635" alt="CMPUT_301_storyboard_sequences" src="https://github.com/user-attachments/assets/606f962f-d5e3-4740-b1db-a93c29d4bea1" />
 
 
+---
+
+Story Board Use Case Flows:
+
+
+Mohib:
+<img width="1004" height="1234" alt="Image 2026-10-19 at 7 28 PM" src="https://github.com/user-attachments/assets/53ef1eee-edd4-4510-9dea-cd36688194b6" />
+
 
 
