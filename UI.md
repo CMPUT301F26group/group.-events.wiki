@@ -3,6 +3,7 @@
 - Page for entrant reserving a campsite for a specific timeline from the reservation history page.
 - Lottery result component
 - Edit campsite - for owner
+<img width="287" height="639" alt="Entrant Reservation Confirmation Page" src="https://github.com/user-attachments/assets/e0e83569-5120-491d-b042-299e907bc1b5" />
 
 ---
 
