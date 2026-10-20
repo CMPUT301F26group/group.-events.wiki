@@ -2,6 +2,8 @@
 - Accept terms and conditions
 - Lottery result component
 - Edit campsite - for owner
+
+* Entrant Reservation Confirmation Page
 <img width="287" height="639" alt="Entrant Reservation Confirmation Page" src="https://github.com/user-attachments/assets/e0e83569-5120-491d-b042-299e907bc1b5" />
 
 ---
