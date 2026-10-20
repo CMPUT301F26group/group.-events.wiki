@@ -4,7 +4,7 @@
 - Edit campsite - for owner
 
 * Entrant Reservation Confirmation Page
-<img width="287" height="639" alt="Entrant Reservation Confirmation Page" src="https://github.com/user-attachments/assets/e0e83569-5120-491d-b042-299e907bc1b5" />
+<img width="716" height="682" alt="Screenshot 2026-10-20 at 16 05 06" src="https://github.com/user-attachments/assets/d287f5ae-ad98-4b8d-b6a3-2b8d5a663e6b" />
 
 ---
 
