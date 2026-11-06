@@ -5,8 +5,7 @@
 <img width="3632" alt="Owner" src="https://github.com/user-attachments/assets/d9085c2a-4675-4292-9268-929daf6ccf1c" />
 
 # Entrant 
-<img width="3183" alt="Entrant discovery + scan(2)" src="https://github.com/user-attachments/assets/4332115a-b0ff-4039-9f68-ecff8c7209fe" />
-<img width="3632" alt="Entrant lottery bookings profile" src="https://github.com/user-attachments/assets/d9f0a271-9069-4801-baa8-4e36bd0bc7fe" />
+<img width="1444" height="8192" alt="campsite_storyboards_Enterant drawio" src="https://github.com/user-attachments/assets/40c2678b-361b-4a31-8e01-ed8638b82a37" />
 
 # Diagram
 
