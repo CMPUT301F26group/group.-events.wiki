@@ -27,4 +27,4 @@
 <img width="3600" alt="15_admin_acts_as_owner_or_entrant" src="https://github.com/user-attachments/assets/2e8af22a-df0f-44c8-90f2-5caa7be2e6aa" />
 
 # Diagram (Full SVG)
-[Full diagram SVG Download](https://github.com/user-attachments/assets/6a95e62b-633d-41a6-b23f-7201787d7cae)
+[Full diagram SVG](https://github.com/user-attachments/assets/6a95e62b-633d-41a6-b23f-7201787d7cae)
