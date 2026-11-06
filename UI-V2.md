@@ -5,7 +5,7 @@
 <img width="3632" alt="Owner" src="https://github.com/user-attachments/assets/0b34e274-1589-42ca-85c4-4c3ceb1e5c98" />
 
 # Entrant
-<img width="4081" alt="Entrant discovery and scan" src="https://github.com/user-attachments/assets/feec30d2-9186-425c-8339-ac69a3b27ef0" />
+<img width="3183" alt="Entrant discovery + scan(2)" src="https://github.com/user-attachments/assets/01339bac-d065-4d3e-8082-30573d1baf08" />
 
 <img width="3632" alt="Entrant lottery bookings profile" src="https://github.com/user-attachments/assets/307b25b7-bdf4-4824-927b-6ad44be32807" />
 
