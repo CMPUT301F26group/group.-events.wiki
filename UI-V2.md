@@ -1,5 +1,5 @@
 # Admin
-<img width="3632" alt="Admin" src="https://github.com/user-attachments/assets/8b430c64-fab8-4270-9f52-4acfa0ad5c37" />
+<img width="3632"  alt="Admin_campsite_storyboards" src="https://github.com/user-attachments/assets/97e4ff50-3b8a-4909-94f5-e4e1e70039fd" />
 
 # Owner
 <img width="3632"  alt="Owner_campsite_storyboards" src="https://github.com/user-attachments/assets/4d0f0e75-5d6d-4909-aa9e-a6d351e2cae8" />
