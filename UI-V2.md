@@ -9,7 +9,7 @@
 
 <img width="3632" alt="Entrant lottery bookings profile" src="https://github.com/user-attachments/assets/307b25b7-bdf4-4824-927b-6ad44be32807" />
 
-# Diagram
+# Diagram (Github friendly)
 <img width="7491" alt="01_sign_up_search_and_join_a_lottery" src="https://github.com/user-attachments/assets/aac4acb5-55a8-4708-bcc8-4dbe2b6abd59" />
 <img width="4455" alt="02_scan_a_promo_qr_code" src="https://github.com/user-attachments/assets/6a1359e7-0c8a-4761-a8b2-49e97f0c0e19" />
 <img width="5670" alt="03_lottery_result_reserve_or_decline" src="https://github.com/user-attachments/assets/f4865973-3b1c-4baf-be33-12f4899571d5" />
@@ -25,3 +25,6 @@
 <img width="5367" alt="13_browse_and_remove_images" src="https://github.com/user-attachments/assets/23e7807c-e434-4430-b4f7-9cd40c3c92b0" />
 <img width="2700" alt="14_review_logs" src="https://github.com/user-attachments/assets/fd11c11c-ae79-41f3-bacf-adfa5eb43807" />
 <img width="3600" alt="15_admin_acts_as_owner_or_entrant" src="https://github.com/user-attachments/assets/2e8af22a-df0f-44c8-90f2-5caa7be2e6aa" />
+
+# Diagram (Full SVG)
+<img width="2502" alt="diagram" src="https://github.com/user-attachments/assets/6a95e62b-633d-41a6-b23f-7201787d7cae" />
