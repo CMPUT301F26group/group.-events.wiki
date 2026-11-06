@@ -10,4 +10,6 @@
 <img width="3632" alt="Entrant lottery bookings profile" src="https://github.com/user-attachments/assets/307b25b7-bdf4-4824-927b-6ad44be32807" />
 
 # Diagram
-<img width="2502" alt="diagram" src="https://github.com/user-attachments/assets/8403f33c-9602-42a9-b61b-5406c955d360" />
+<img width="2502" alt="diagram1" src="https://github.com/user-attachments/assets/9ef5dafd-24d6-44de-b762-ec5d4935ef81" />
+<img width="2502" alt="diagram2" src="https://github.com/user-attachments/assets/ec21bfe9-923b-47c1-8b64-f663dad9eebb" />
+<img width="2503" alt="diagram3" src="https://github.com/user-attachments/assets/d3287e77-9f7f-4e52-aac8-0a6752ed2645" />
