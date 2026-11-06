@@ -5,7 +5,8 @@
 <img width="3632" alt="Owner" src="https://github.com/user-attachments/assets/d9085c2a-4675-4292-9268-929daf6ccf1c" />
 
 # Entrant 
-<img width="1444" height="8192" alt="campsite_storyboards_Enterant drawio" src="https://github.com/user-attachments/assets/40c2678b-361b-4a31-8e01-ed8638b82a37" />
+<img width="3854" height="8192" alt="campsite_storyboards(1)-Storyboards drawio" src="https://github.com/user-attachments/assets/32beafbc-d242-490c-8b7f-b0b9ecfd72df" />
+
 
 # Diagram
 
